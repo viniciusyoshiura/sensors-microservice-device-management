@@ -1,2 +1,2 @@
 # microservice-sensors-device-management
-Repository for device-management of the microservice-sensors project
+Repository for the microservice device-management of the sensors project
